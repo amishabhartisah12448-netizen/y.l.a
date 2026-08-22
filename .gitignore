@@ -28,3 +28,8 @@ Thumbs.db
 
 # Generated files - uncomment if these can be recreated
 # generated/
+# Vector database
+chroma_db/
+
+# Generated output files
+generated/*.pdf

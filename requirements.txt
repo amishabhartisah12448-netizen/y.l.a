@@ -1,10 +1,8 @@
-streamlit
-groq
+streamlit>=1.37.0
+groq>=0.30.0
 chromadb
 sentence-transformers
-pypdf
 pymupdf
+pypdf
 python-dotenv
 reportlab
-requests
-huggingface_hub
