@@ -22,7 +22,6 @@ Instead of requiring users to manually search through large amounts of informati
 The application is designed around the idea of a **digital legal and citizen assistance platform** that can:
 
 * ⚖️ Answer legal and law-related questions
-* 🏛️ Provide information about government schemes
 * 📄 Explain notices and official documents
 * 📝 Assist with document generation
 * 🔎 Retrieve relevant information using vector search
@@ -71,7 +70,6 @@ Final Response
 
 The platform can be extended with information about Indian government schemes to help users understand:
 
-* Scheme eligibility
 * Benefits
 * Required documents
 * Application procedures
@@ -377,13 +375,11 @@ Y.L.A. is designed to be modular and extensible. Potential future improvements i
 * [ ] Integration of a comprehensive database of Indian government schemes
 * [ ] Expanded constitutional and legal knowledge base
 * [ ] RTI application assistance
-* [ ] Multilingual support for Indian languages
 * [ ] Voice-based interaction
 * [ ] Legal document summarization
 * [ ] Source citations in generated responses
 * [ ] User authentication and conversation history
 * [ ] Government portal integrations
-* [ ] Advanced eligibility matching for government schemes
 * [ ] Real-time legal and policy updates
 * [ ] Improved agent orchestration
 * [ ] Evaluation pipeline for RAG response quality
