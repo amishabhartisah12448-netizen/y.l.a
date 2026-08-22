@@ -49,7 +49,7 @@ if st.session_state.get("rn_plan"):
 
     st.subheader("Sources")
     for s in plan.get("sources", []):
-        st.caption(f"📄 {s.get('title')} — page {s.get('page')}")
+        st.caption(f"📄 {s.get('title')} — {s.get('reference', '')}")
 
     st.divider()
     if st.button("Generate Complaint"):

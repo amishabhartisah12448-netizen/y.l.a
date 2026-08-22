@@ -7,10 +7,11 @@ def search(query, k=3, category=None):
 
     passages = []
     for doc, meta in zip(results["documents"][0], results["metadatas"][0]):
+        reference = meta.get("reference") or f"page {meta.get('page', '?')}"
         passages.append({
             "text": doc,
             "source": meta.get("source"),
             "category": meta.get("category"),
-            "page": meta.get("page")
+            "reference": reference
         })
     return passages

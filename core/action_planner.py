@@ -13,16 +13,14 @@ Respond ONLY with JSON in this exact schema:
   "authority": "which authority/department to approach",
   "action_plan": ["step 1", "step 2", "..."],
   "warnings": ["any caveat or missing info"],
-  "sources": [{"title": "source filename", "page": 1}]
+  "sources": [{"title": "source filename", "reference": "Article 21 or page 3"}]
 }"""
 
 def get_action_plan(problem_text):
     passages = search(problem_text, k=3)
-
     context = "\n\n".join(
-        f"[Source: {p['source']}, page {p['page']}]\n{p['text']}"
+        f"[Source: {p['source']}, {p['reference']}]\n{p['text']}"
         for p in passages
     )
-
     user_prompt = f"CITIZEN PROBLEM:\n{problem_text}\n\nSOURCES:\n{context}"
     return ask_json(ACTION_PLAN_PROMPT, user_prompt, max_tokens=800)

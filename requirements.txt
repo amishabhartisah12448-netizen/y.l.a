@@ -3,5 +3,8 @@ groq
 chromadb
 sentence-transformers
 pypdf
+pymupdf
 python-dotenv
 reportlab
+requests
+huggingface_hub

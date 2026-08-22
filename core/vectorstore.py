@@ -4,7 +4,6 @@ from chromadb.utils import embedding_functions
 CHROMA_PATH = "chroma_db"
 COLLECTION_NAME = "nyayasetu_docs"
 
-# Downloads a small (~90MB) embedding model on first run — needs internet once, then works offline
 embedding_fn = embedding_functions.SentenceTransformerEmbeddingFunction(
     model_name="all-MiniLM-L6-v2"
 )

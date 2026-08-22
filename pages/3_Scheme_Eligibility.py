@@ -46,6 +46,6 @@ if st.session_state.get("scheme_result"):
 
     st.subheader("Sources")
     for s in result.get("sources", []):
-        st.caption(f"📄 {s.get('title')} — page {s.get('page')}")
+        st.caption(f"📄 {s.get('title')} — {s.get('reference', '')}")
 
     st.caption("⚠️ Based on the information provided. This is not a final legal determination of eligibility.")

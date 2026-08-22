@@ -13,17 +13,15 @@ Respond ONLY with JSON in this exact schema:
   "conditions_missing": ["condition or info still needed", "..."],
   "required_documents": ["document 1", "..."],
   "application_steps": ["step 1", "..."],
-  "sources": [{"title": "source filename", "page": 1}]
+  "sources": [{"title": "source filename", "reference": "Article 21 or page 3"}]
 }"""
 
 def check_eligibility(age, state, occupation, income):
     profile = f"Age: {age}\nState: {state}\nOccupation: {occupation}\nAnnual income: ₹{income}"
     passages = search(profile, k=3, category="schemes")
-
     context = "\n\n".join(
-        f"[Source: {p['source']}, page {p['page']}]\n{p['text']}"
+        f"[Source: {p['source']}, {p['reference']}]\n{p['text']}"
         for p in passages
     )
-
     user_prompt = f"CITIZEN PROFILE:\n{profile}\n\nSOURCES:\n{context}"
     return ask_json(SCHEME_PROMPT, user_prompt, max_tokens=600)
